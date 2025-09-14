@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "240218496149",
+    "project_id": "crud-tutorial-a5969",
+    "storage_bucket": "crud-tutorial-a5969.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:240218496149:android:1d93fe1f0972db3b4f4f9c",
+        "android_client_info": {
+          "package_name": "com.example.crud_firebase_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANXvGfCiGCbprkJP_wM_n1yLSfTgjkS1E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
